@@ -1,0 +1,21 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="NavBar.Master.cs" Inherits="ProjectPSD.Views.NavBar" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>
+        <asp:ContentPlaceHolder ID="head" runat="server" />
+    </title>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:Menu ID="NavigationMenu" runat="server" Orientation="Horizontal" OnMenuItemClick="NavigationMenu_MenuItemClick">
+            </asp:Menu>
+            <asp:Label ID="lblUser" runat="server" Font-Bold="true" />
+            <hr />
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </div>
+    </form>
+</body>
+</html>
